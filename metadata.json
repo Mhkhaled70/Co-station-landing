@@ -1,0 +1,6 @@
+{
+  "name": "CoStation",
+  "description": "Flexible Coworking Space beside Metro Station in Mirpur, Dhaka.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
